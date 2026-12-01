@@ -16,7 +16,7 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [Rexel Product API](#rexel-product-api) | `/v2/rexel/product` | 2 | Get a Rexel France product page |
-| [Rexel Search API](#rexel-search-api) | `/v2/rexel/search` | 2 | Search Rexel France by keyword, EAN or search URL. Returns product cards and pagination via browser rendering. |
+| [Rexel Search API](#rexel-search-api) | `/v2/rexel/search` | 1 | Search Rexel France by keyword, EAN or search URL. Returns product cards and pagination. |
 
 ## Table of contents
 
@@ -179,9 +179,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Rexel Search API
 
-Search Rexel France by keyword, EAN or search URL. Returns product cards and pagination via browser rendering.
+Search Rexel France by keyword, EAN or search URL. Returns product cards and pagination.
 
-`GET | POST https://api.piloterr.com/v2/rexel/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/rexel/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -189,7 +189,7 @@ Search Rexel France by keyword, EAN or search URL. Returns product cards and pag
 |---|---|---|---|
 | `query` | string | ✅ | Keyword, EAN, or Rexel France search URL. |
 | `page` | string | — | Page number (1-based). Page 1 omits `page` in the URL. |
-| `return_page_source` | boolean | — | When `true`, return rendered HTML instead of JSON. |
+| `return_page_source` | boolean | — | When `true`, return the page HTML instead of JSON. |
 
 ### Python example
 
@@ -354,7 +354,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/rexel/product` **2**, `/v2/rexel/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/rexel/product` **2**, `/v2/rexel/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Rexel API return?
 
@@ -393,9 +393,9 @@ Use Piloterr from your own language with a typed client:
 - [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
 - [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
 - [Action Scraper API](https://github.com/piloterr/action-scraper)
+- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
+- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
 - [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
-- [Alibaba Scraper API](https://github.com/piloterr/alibaba-scraper)
-- [AliExpress Scraper API](https://github.com/piloterr/aliexpress-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
