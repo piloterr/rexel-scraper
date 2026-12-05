@@ -167,7 +167,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `images` | string[] |  |
 | `rexel_ref` | string |  |
 | `product_id` | integer |  |
-| `breadcrumbs` | object |  |
+| `breadcrumbs` | null |  |
 | `description` | string |  |
 | `specifications` | object |  |
 | `specifications.gamme` | string |  |
@@ -296,7 +296,7 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `results[]` | object[] |  |
-| `results[].ean` | object |  |
+| `results[].ean` | null |  |
 | `results[].url` | string |  |
 | `results[].name` | string |  |
 | `results[].brand` | string |  |
